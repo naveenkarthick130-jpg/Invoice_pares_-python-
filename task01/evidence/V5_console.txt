@@ -1,0 +1,22 @@
+$ python invoice_parser.py synthetic/malformed_mix.csv
+Invoice CSV checker
+  Checking: synthetic/malformed_mix.csv
+
+  Rows read     : 11
+  [OK] Good rows: 2   -> saved to output/V5_clean.csv
+  Grand total   : 97.50   (sum of quantity x unit_price)
+  [!!] Problems : 9   -> details in evidence/V5.log
+
+  Problem rows (line number: reason):
+    - line 3: quantity is not a whole number: 'abc'
+    - line 4: date is not ISO format (YYYY-MM-DD): 'not-a-date'
+    - line 5: unit_price is missing/empty
+    - line 6: expected 6 columns, found 5
+    - line 7: duplicate invoice_id 'SYN-0001' (first seen on line 2)
+    - line 8: quantity must be > 0, got -4
+    - line 9: tax_rate must be between 0 and 100, got 150
+    - line 10: quantity is not a whole number: '2.5'
+    - line 11: unit_price must be >= 0, got -9
+
+  Fix those lines in the original file and run again.
+[exit code 1]

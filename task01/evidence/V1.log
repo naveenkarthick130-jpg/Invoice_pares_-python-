@@ -1,0 +1,9 @@
+2026-12-17 21:49:44 INFO START input=input/practice-data.csv
+2026-12-17 21:49:44 WARNING line 5 | date is not ISO format (YYYY-MM-DD): '03/04/2026' | raw=['INV-004', '03/04/2026', 'CUST-A', '1', '99.00', '10']
+2026-12-17 21:49:44 WARNING line 6 | quantity is not a whole number: 'two' | raw=['INV-005', '2026-03-05', 'CUST-D', 'two', '45.00', '12']
+2026-12-17 21:49:44 WARNING line 7 | unit_price is missing/empty | raw=['INV-006', '2026-03-06', 'CUST-B', '3', '', '18']
+2026-12-17 21:49:44 WARNING line 8 | expected 6 columns, found 5 | raw=['INV-007', '2026-03-07', 'CUST-C', '4', '30.00']
+2026-12-17 21:49:44 WARNING line 9 | duplicate invoice_id 'INV-002' (first seen on line 3) | raw=['INV-002', '2026-03-08', 'CUST-E', '1', '10.00', '10']
+2026-12-17 21:49:44 WARNING line 10 | quantity must be > 0, got -2 | raw=['INV-009', '2026-03-09', 'CUST-A', '-2', '15.00', '10']
+2026-12-17 21:49:44 WARNING line 11 | tax_rate must be between 0 and 100, got 180 | raw=['INV-010', '2026-03-10', 'CUST-F', '6', '12.00', '180']
+2026-12-17 21:49:44 INFO END total=11 valid=4 malformed=7

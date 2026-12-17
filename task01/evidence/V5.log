@@ -1,0 +1,11 @@
+2026-12-17 21:49:45 INFO START input=synthetic/malformed_mix.csv
+2026-12-17 21:49:45 WARNING line 3 | quantity is not a whole number: 'abc' | raw=['SYN-0002', '2026-02-02', 'Customer Code 2', 'abc', '20', '5']
+2026-12-17 21:49:45 WARNING line 4 | date is not ISO format (YYYY-MM-DD): 'not-a-date' | raw=['SYN-0003', 'not-a-date', 'Customer Code 3', '2', '15', '5']
+2026-12-17 21:49:45 WARNING line 5 | unit_price is missing/empty | raw=['SYN-0004', '2026-02-04', 'Customer Code 4', '2', '', '5']
+2026-12-17 21:49:45 WARNING line 6 | expected 6 columns, found 5 | raw=['SYN-0005', '2026-02-05', 'Customer Code 5', '2', '15']
+2026-12-17 21:49:45 WARNING line 7 | duplicate invoice_id 'SYN-0001' (first seen on line 2) | raw=['SYN-0001', '2026-02-06', 'Customer Code 1', '1', '9', '5']
+2026-12-17 21:49:45 WARNING line 8 | quantity must be > 0, got -4 | raw=['SYN-0007', '2026-02-07', 'Customer Code 2', '-4', '9', '5']
+2026-12-17 21:49:45 WARNING line 9 | tax_rate must be between 0 and 100, got 150 | raw=['SYN-0008', '2026-02-08', 'Customer Code 3', '4', '9', '150']
+2026-12-17 21:49:45 WARNING line 10 | quantity is not a whole number: '2.5' | raw=['SYN-0009', '2026-02-09', 'Customer Code 4', '2.5', '9', '5']
+2026-12-17 21:49:45 WARNING line 11 | unit_price must be >= 0, got -9 | raw=['SYN-0010', '2026-02-10', 'Customer Code 5', '1', '-9', '5']
+2026-12-17 21:49:45 INFO END total=11 valid=2 malformed=9

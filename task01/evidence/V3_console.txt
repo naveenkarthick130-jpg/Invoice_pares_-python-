@@ -1,0 +1,7 @@
+$ python invoice_parser.py synthetic/empty_zero_bytes.csv
+Invoice CSV checker
+  Checking: synthetic/empty_zero_bytes.csv
+
+  [X] The file is empty: synthetic/empty_zero_bytes.csv
+      Tip: Open it and make sure it has a header line and data rows.
+[exit code 2]

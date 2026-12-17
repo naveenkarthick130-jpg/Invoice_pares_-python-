@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+invoice_id,INVOICE-0001,Synthetic identifier; preserve as text
+date,2026-01-01,ISO date/time
+customer_code,Customer Code 1,Customer code; fictional practice value
+quantity,7,Quantity; fictional practice value
+unit_price,115,Unit price; fictional practice value
+tax_rate,15,Tax rate; fictional practice value

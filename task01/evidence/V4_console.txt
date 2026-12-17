@@ -1,0 +1,7 @@
+$ python invoice_parser.py synthetic/does_not_exist.csv
+Invoice CSV checker
+  Checking: synthetic/does_not_exist.csv
+
+  [X] I could not find the file: synthetic/does_not_exist.csv
+      Tip: Check the file name and folder, e.g. input/practice-data.csv
+[exit code 2]

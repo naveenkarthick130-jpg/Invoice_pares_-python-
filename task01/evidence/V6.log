@@ -1,0 +1,2 @@
+2026-12-17 21:49:45 INFO START input=synthetic/bad_header.csv
+2026-12-17 21:49:45 ERROR unexpected header (expected ['invoice_id', 'date', 'customer_code', 'quantity', 'unit_price', 'tax_rate'])

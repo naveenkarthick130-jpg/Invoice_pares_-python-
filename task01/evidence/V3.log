@@ -1,0 +1,2 @@
+2026-12-17 21:49:45 INFO START input=synthetic/empty_zero_bytes.csv
+2026-12-17 21:49:45 ERROR input file is empty: synthetic/empty_zero_bytes.csv

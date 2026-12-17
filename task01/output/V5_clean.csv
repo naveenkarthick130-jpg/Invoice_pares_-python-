@@ -1,0 +1,3 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate,line_total
+SYN-0001,2026-02-01,3,10.50,5,52.50
+SYN-0011,2026-02-11,1,9,5,45.00

@@ -1,0 +1,9 @@
+$ python invoice_parser.py synthetic/empty_header_only.csv
+Invoice CSV checker
+  Checking: synthetic/empty_header_only.csv
+
+  Rows read     : 0
+  [OK] Good rows: 0   -> saved to output/V2_clean.csv
+  Grand total   : 0   (sum of quantity x unit_price)
+  [OK] No problems found. Your file is clean.
+[exit code 0]

@@ -1,0 +1,20 @@
+$ python invoice_parser.py input/practice-data.csv
+Invoice CSV checker
+  Checking: input/practice-data.csv
+
+  Rows read     : 11
+  [OK] Good rows: 4   -> saved to output/V1_clean.csv
+  Grand total   : 4785.40   (sum of quantity x unit_price)
+  [!!] Problems : 7   -> details in evidence/V1.log
+
+  Problem rows (line number: reason):
+    - line 5: date is not ISO format (YYYY-MM-DD): '03/04/2026'
+    - line 6: quantity is not a whole number: 'two'
+    - line 7: unit_price is missing/empty
+    - line 8: expected 6 columns, found 5
+    - line 9: duplicate invoice_id 'INV-002' (first seen on line 3)
+    - line 10: quantity must be > 0, got -2
+    - line 11: tax_rate must be between 0 and 100, got 180
+
+  Fix those lines in the original file and run again.
+[exit code 1]
