@@ -78,14 +78,6 @@ def check_row(raw_row):
 
 
 def read_invoices(input_path):
-    """
-    Read the CSV file.
-    Returns: (good_rows, problems, total_rows)
-      good_rows  = list of checked rows
-      problems   = list of (line_number, reason, raw_row)
-      total_rows = how many data rows were read
-    Raises FileNotFoundError / ValueError if the file itself is unusable.
-    """
     path = Path(input_path)
     if not path.is_file():
         raise FileNotFoundError(path)
@@ -98,7 +90,7 @@ def read_invoices(input_path):
     with open(path, newline="", encoding="utf-8-sig") as file:
         reader = csv.reader(file)
 
-        # Step A: check the header line.
+      
         header = next(reader, None)
         if header is None:
             raise ValueError("empty input file")
